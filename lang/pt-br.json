@@ -1,0 +1,30 @@
+{
+    "hero": {
+        "name": "Daniel Marcos da Silva Mello",
+        "subtitle": "Desenvolvedor Full Stack"
+    },
+    "nav": {
+        "home": "Home",
+        "about": "Sobre",
+        "projects": "Projetos",
+        "contact": "Contato"
+    },
+    "sections": {
+        "projects_title": "Meus Projetos",
+        "about_title": "Sobre Mim",
+        "skills_title": "Habilidades",
+        "contact_title": "Contatos"
+    },
+    "about": {
+        "content": "Sou estudante de Análise e Desenvolvimento de Sistemas no IFSP Campinas e atuo como estagiário na UNICAMP. Tenho foco no desenvolvimento web, com experiência prática em PHP, HTML, CSS, JavaScript e WordPress. Busco sempre contribuir com soluções tecnológicas inovadoras, aplicando lógica e criatividade para resolver desafios reais de forma simples e eficiente."
+    },
+    "contact": {
+        "email": "danmarmel07@gmail.com",
+        "linkedin": "linkedin.com/in/daniel-marcos-da-silva-mello-b6172a286/",
+        "github": "github.com/DanielMello07",
+        "phone": "(19) 98709-9033"
+    },
+    "footer": {
+        "copyright": "© 2026 Daniel Marcos da Silva Mello. Todos os direitos reservados."
+    }
+}

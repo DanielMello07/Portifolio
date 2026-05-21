@@ -1,0 +1,145 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0d18;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.custom-navbar {
+    background-color: rgba(11, 13, 24, 0.95);
+    backdrop-filter: blur(10px); 
+    border-bottom: 1px solid #1a1d36;
+}
+
+.nav-link {
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-span {
+    color: #a0a5c0;
+    font-weight: 500;
+}
+
+.nav-link:hover .nav-span {
+    color: #ffffff;
+}
+
+/* Seções e Fundos Alternados para hierarquia visual */
+.bg-darker {
+    background-color: #070810;
+}
+
+.text-secondary {
+    color: #a0a5c0 !important;
+}
+
+/* Estrutura do Carrossel */
+.project-placeholder {
+    height: 400px;
+    background-color: #1a1d36;
+    border-radius: 8px;
+}
+
+.carousel-img {
+    height: 400px;
+    object-fit: cover; /* Garante que a imagem não fique esticada */
+    border-radius: 8px;
+}
+
+/* Fundo semi-transparente para garantir leitura do texto no carrossel (Acessibilidade/Contraste) */
+.carousel-bg {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 8px;
+    bottom: 20px;
+}
+
+/* Botões de Contato */
+.btn-outline-light {
+    border-color: #2a2e54;
+    color: #ffffff;
+}
+
+.btn-outline-light:hover {
+    background-color: #2a2e54;
+    border-color: #2a2e54;
+}
+
+/* Habilidades (Badges) */
+.badge.bg-primary {
+    background-color: #1a1d36 !important;
+    border: 1px solid #2a2e54;
+    color: #e0e4ff;
+    font-weight: normal;
+}
+
+/* Seletor de Idioma / UX Feedback */
+.lang-switcher {
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    background-color: #16192b;
+    border-radius: 20px;
+    border: 1px solid #2a2e54;
+}
+
+.lang-btn {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    color: #a0a5c0;
+    transition: color 0.2s ease, transform 0.1s ease;
+    padding: 2px 6px;
+}
+
+.lang-btn:hover {
+    color: #ffffff;
+}
+
+.lang-btn.active {
+    color: #00d2ff; /* Destaque visual indicando o idioma corrente */
+    text-shadow: 0 0 8px rgba(0, 210, 255, 0.5);
+}
+
+
+/* Ajuste Responsivo: Caixinha Suspensa à Direita */
+@media (max-width: 991.98px) {
+    /* Transforma o menu em um card flutuante absoluto */
+    .navbar-collapse {
+        position: absolute;
+        top: 70px; /* Distância exata do topo da barra */
+        right: 15px; /* Alinhado à borda direita da tela */
+        background-color: #16192b;
+        border: 1px solid #2a2e54;
+        border-radius: 12px;
+        padding: 20px;
+        width: 220px; /* Largura fixa ideal para a caixinha */
+        box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+        z-index: 1050;
+    }
+
+    /* Alinha os links verticalmente dentro da caixinha */
+    .navbar-nav {
+        align-items: flex-start !important; 
+        gap: 12px;
+    }
+
+    .nav-link {
+        padding: 5px 0;
+        width: 100%;
+    }
+
+    /* Ajusta o seletor de idioma para ocupar a largura da caixinha */
+    .lang-switcher {
+        margin-top: 15px;
+        width: 100%;
+        justify-content: center;
+    }
+}

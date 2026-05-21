@@ -1,0 +1,30 @@
+{
+    "hero": {
+        "name": "Daniel Marcos da Silva Mello",
+        "subtitle": "Full Stack Developer"
+    },
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "projects": "Projects",
+        "contact": "Contact"
+    },
+    "sections": {
+        "projects_title": "My Projects",
+        "about_title": "About Me",
+        "skills_title": "Skills",
+        "contact_title": "Contact"
+    },
+    "about": {
+        "content": "I am a Systems Analysis and Development student at IFSP Campinas and currently work as an intern at UNICAMP. My focus is on web development, with practical experience in PHP, HTML, CSS, JavaScript, and WordPress. I am always looking to contribute with innovative technological solutions, applying logic and creativity to solve real challenges simply and efficiently."
+    },
+    "contact": {
+        "email": "danmarmel07@gmail.com",
+        "linkedin": "linkedin.com/in/daniel-marcos-da-silva-mello-b6172a286/",
+        "github": "github.com/DanielMello07",
+        "phone": "+55 (19) 98709-9033"
+    },
+    "footer": {
+        "copyright": "© 2026 Daniel Marcos da Silva Mello. All rights reserved."
+    }
+}
